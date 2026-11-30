@@ -1,0 +1,14 @@
+sha256  file
+5208aa6f1716e430235d53e56d01bb4d77f47ec50775d390d04f3f2a73b42f19  Negative Information A; Cosheaf Axioms of the Rejection Fibre---From Local Obstruction to Global Boundary.pdf
+2f469e99882463518dbe4a63e04bb27b7c8165376986cdce21d56bcc1cd55f92  Negative Information B Obstruction Differential and Obstruction Cohomology---Differential Structure of the Rejection Fibre.pdf
+a054a3f347da8f6102c6caf3710360415fc4f574e57025c8e378dad3753d6611  Negative Information C; Obstruction Calculus and Groupoid-Valued Receipts for Heterogeneous Proof Systems.pdf
+96138d585b3bea792a888c3f9358ceb490bb70b7ded05f32bcd6f719130b83c5  Negative Information D; Computability of Obstruction Calculus -- Polynomial-Time Consistency Checking on Finite Covers and the Negative Dual Form of Infor.pdf
+8a8ce945042495d86d98f1bdee95d54c4cf90c667ed50be279f8db1111a8727b  Negative Information E; Negative Information Entropy and Phase Transition Order Parameters -- From Obstruction Sections to Resolution Collapse.pdf
+1e89ef4f3301b6a8faedff655fae6c6f7e8f2bfb319ffc894db4e0fe9c046277  Negative Information F; Duality of Continuity and Discreteness -- Categorical Principles of Negative Information Dynamics.pdf
+34d2e9f40d6c0f26f1d7ede8244fbe616a08310980b178ac18e156def3374aa7  Negative Information G; Obstruction Elimination for Goldbach-Type Problems.pdf
+8198b123b677eaca519a2fa53a77b1401144a665ba145f92d6b96cdafae7bc5e  Negative Information H; Duality of Riemann Zeros and Ghost Boundaries.pdf
+0d7b5af678f92ec96c00dda13ff51579c038d361178655684a349c081f508df7  Negative Information I; Negative Information Cosmology - Metacognitive Topology of Successful and Failed Universes.pdf
+1be30fe8322fe3b33d2fcad57ff0a2f6a8e3da63ebffb823a72736dee9d4ffa6  Negative Information J; Tamed Flows and Wild Faults Diagnosis of Negative Information in Algebraic Representation Theory and Classification of Finite Simple Groups.pdf
+efb2e7590e12543996cdbbb4b8d71738f20cc16e5aeb766b47407f76e9a8947e  Negative Information K; Negative Information Diagnosis in Algorithmic Generalization — Resolution Insufficiency and Inductive Collapse in Overparameterized Mechanisms.pdf
+847b95cce3d7c72edfb9da886238dfcfc3748674c25955bbbd1f90d8b749dbc7  Negative Information L; The Self-Referential Verification Limit of Negative Information and the Metatheoretical Ghost Boundary.pdf
+76a76f37c86c9c2659413d18073d70550432f59b73ac74f0c91ecccb46940c4e  Negative Information M; Computable Closure of Settlement Complex and Path Lifting.pdf

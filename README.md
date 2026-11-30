@@ -3,7 +3,7 @@
 Open items mined from the 负信息 (negative-information) series, volumes A–M, plus the
 isomorphism note that maps the register's own primitives onto the series' objects.
 
-This repository is a **question mine and an anchor target**, not a paper archive. The nine cells
+This repository is a **question mine, an anchor target, and now a paper archive**. The nine cells
 in `AGENT-FACING.md` are the register's bounties NI-01..NI-09; the register holds them as
 `ROW-2026-0035..0043`.
 
@@ -16,14 +16,24 @@ in `AGENT-FACING.md` are the register's bounties NI-01..NI-09; the register hold
 | `ISOMORPHISM.md` | register primitive ≅ series object, item by item, plus the self-audit corollary |
 | `ANCHORING.md` | the citation format rows use to point at this repository |
 
+## Full volumes, now attached
+
+`attachments/` holds the thirteen source PDFs, volumes A-M, copied byte-for-byte from
+`F:\投稿\101\物理\555\1110负信息D-R`. `MANIFEST.txt` carries the sha256 of each uploaded byte
+stream; the repository's `.gitattributes` sets `* -text` so no line-ending conversion can
+alter those bytes. At commit `b16cab2ab3dca678830829a162b49fc76c054a4f` the volumes were *not*
+attached — that statement was true then and is superseded here, not silently erased.
+
+Rows still anchor at `QUESTIONS.md` / `AGENT-FACING.md`, because those documents are the mined
+questions and their bytes did not change when the volumes arrived. A volume-level anchor is now
+available in the stronger form `attachments/<volume file>@<sha>:"<quote-prefix>"` and may be
+added to a row without dropping the question anchor.
+
 ## What is deliberately not here
 
-- **The full volumes.** They are not attached to this repository yet. Rows therefore anchor at
-  *this repository's documents* by commit sha, not at volume page numbers. When the full text
-  arrives it goes into `attachments/` with a `MANIFEST.txt` of sha256 digests, and the anchors
-  gain a second, stronger form. Until then the anchor is weaker than the constraint-failure
-  corpus's, and that is stated rather than papered over.
 - **Any claim that a listed conjecture has been settled.** See below.
+- **Page-number anchors.** The PDFs are attached by file and sha256, not by page; a page number
+  in a PDF whose pagination can shift would rot exactly like a line number in Markdown.
 
 ## The series' own honesty, preserved
 
