@@ -68,3 +68,10 @@ negative-information-corpus/QUESTIONS.md@<40-hex-commit-sha>:"Q1"
 ```
 
 Cross-volume references must carry the volume letter: `D:Q1`, `G:Q2`, `L:Q7`.
+
+## 其他语料仓 / Other corpus repositories
+
+- [theoretical-cartography-corpus](https://github.com/cangzeng/theoretical-cartography-corpus)
+- [axiom-dynamics-corpus](https://github.com/cangzeng/axiom-dynamics-corpus)
+- [constraint-failure-corpus](https://github.com/cangzeng/constraint-failure-corpus)
+- [semantic-grounding-corpus](https://github.com/cangzeng/semantic-grounding-corpus)
